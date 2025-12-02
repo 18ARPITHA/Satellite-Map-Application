@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [6.8, 51.2],
+            [7.4, 51.2],
+            [7.4, 51.6],
+            [6.8, 51.6],
+            [6.8, 51.2]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Large Test Area",
+        "description": "A larger polygon covering North Rhine-Westphalia region"
+      }
+    }
+  ]
+}
+

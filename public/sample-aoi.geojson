@@ -1,0 +1,52 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [7.0, 51.3],
+            [7.2, 51.3],
+            [7.2, 51.5],
+            [7.0, 51.5],
+            [7.0, 51.3]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Sample Area 1",
+        "description": "Test polygon area"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [7.1, 51.4]
+      },
+      "properties": {
+        "name": "Sample Point",
+        "description": "Test point location"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [7.05, 51.35],
+          [7.15, 51.35],
+          [7.15, 51.45],
+          [7.05, 51.45]
+        ]
+      },
+      "properties": {
+        "name": "Sample Line",
+        "description": "Test line feature"
+      }
+    }
+  ]
+}
+
